@@ -5,7 +5,6 @@ const app = express();
 // app.get('/', (req, res) => {
 //     res.send('Server is ready!')
 // })
-
 app.get('/api/jokes', (req, res) => { // standardisation of url.
     const jokes = [
         {

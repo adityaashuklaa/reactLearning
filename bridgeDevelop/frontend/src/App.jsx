@@ -17,7 +17,6 @@ function App() {
     <>
       <h1>Full stack development.</h1>
       <p>Jokes: {jokes.length}</p>
-
       {
         jokes.map((joke, index) => (
           <div key={joke.id}>
